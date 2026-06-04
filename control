@@ -1,0 +1,10 @@
+// YouLyPlusTIDAL - Control file
+Package: com.youlyplus.tidal
+Name: YouLyPlusTIDAL
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Apple Music-style synced lyrics for TIDAL iOS via LyricsPlus/KPoe, Radiant/Atomix, and LRCLIB APIs
+Maintainer: YouLy+ Contributors
+Author: YouLy+ Contributors
+Section: Tweaks
+Depends: mobilesubstrate
